@@ -3,6 +3,7 @@ class Triangle extends Shape {
 
     // Constructor
     Triangle(double base, double height) {
+        super(2,5);
         this.base = base;
         this.height = height;
     }
